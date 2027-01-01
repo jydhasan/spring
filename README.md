@@ -2,6 +2,19 @@
 
 **ডেটার পথ:** Vue (5173) → Spring Boot (8080) → Supabase PostgreSQL
 
+## Supabase Connection
+```
+spring.datasource.url=jdbc:postgresql://aws-1-ap-southeast-2.pooler.supabase.com:5432/postgres?sslmode=require
+spring.datasource.username=postgres.wxvejbfaxsenufndgsqq
+spring.datasource.password= your password
+
+spring.datasource.hikari.maximum-pool-size=5
+spring.datasource.hikari.minimum-idle=1
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+```
+
 ## ১. Dependencies (`pom.xml`)
 
 ```xml
